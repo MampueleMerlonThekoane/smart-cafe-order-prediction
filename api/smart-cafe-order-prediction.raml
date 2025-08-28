@@ -1,0 +1,26 @@
+#%RAML 1.0  # RAML declaration, required for all RAML 1.0 specs
+
+# ================================
+# API Metadata
+# ================================
+title: Smart Café Order Prediction API   # Human-readable name of the API
+version: v1                              # API version number
+baseUri: http://localhost:8081/api       # Base URI for local testing
+
+# ================================
+# Resources (endpoints)
+# ================================
+
+# Health check endpoint
+# Purpose: Used to quickly verify that the API is running and accessible.
+# This is commonly used by monitoring tools or developers during testing.
+# Returns a simple JSON message.
+ /health:
+  get:
+    description: Simple health check for the API  # Explanation of this method
+    responses:
+      200:
+        body:
+          application/json:
+            example:
+              message: "API is running"   # Example response
